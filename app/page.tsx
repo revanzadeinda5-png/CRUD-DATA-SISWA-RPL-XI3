@@ -65,7 +65,7 @@ export default function Home() {
           <div>
             <h1 className="text-3xl font-bold">Data Siswa</h1>
 
-            <p className="mt-1 text-gray-600">CRUD Next.js + Supabase</p>
+            <p className="mt-1 text-gray-600">CRUD Next.js + Supabase & test deploy netlify</p>
           </div>
 
           <Link
